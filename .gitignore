@@ -1,0 +1,27 @@
+# Dependencies
+**/node_modules/
+**/bin/
+**/obj/
+**/.vs/
+
+# Data & uploads
+/data/documents/*
+!/data/documents/.gitkeep
+/data/*.db
+/data/*.db-*
+/data/*.pdf
+/data/*.docx
+/tools-docx/
+
+# Env / secrets
+.env
+.env.local
+*.user
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Build
+frontend/dist/

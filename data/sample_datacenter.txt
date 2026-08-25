@@ -1,0 +1,19 @@
+Datacenter RAG Proje Dokümantasyonu
+
+Plesk, web hosting kontrol panelidir. Web siteleri, domainler, e-posta hesapları ve veritabanlarını yönetmek için kullanılır.
+Plesk ile SSL sertifikası kurulumu, DNS ayarları ve PHP sürüm seçimi yapılabilir.
+
+pfSense bir açık kaynak firewall ve router dağıtımıdır. Firewall kuralı oluşturmak için:
+1. Firewall menüsünden Rules bölümüne gidin.
+2. İlgili arayüzü (WAN veya LAN) seçin.
+3. Add butonu ile yeni kural ekleyin.
+4. Action, Protocol, Source ve Destination alanlarını doldurun.
+5. Apply Changes ile kuralı uygulayın.
+
+VMware ESXi hipervizör, fiziksel sunucu üzerinde sanal makineler çalıştırmayı sağlar.
+vCenter Server ise birden fazla ESXi hostunu merkezi olarak yönetmek için kullanılır.
+vMotion ile çalışan sanal makineler hostlar arasında taşınabilir.
+
+Windows Server Active Directory, kullanıcı ve bilgisayar hesaplarını merkezi yönetir.
+Group Policy ile güvenlik ve yapılandırma politikaları dağıtılır.
+PowerShell ile Windows Server yönetimi otomasyonu yapılır.

@@ -1,0 +1,5 @@
+﻿pfSense Firewall Ozet
+pfSense acik kaynakli bir firewall yazilimidir.
+Yeni kural eklemek icin Firewall > Rules menusunu kullanin.
+WAN ve LAN arayuzleri icin ayri kurallar tanimlanabilir.
+Apply Changes ile kurallar aktif edilir.
