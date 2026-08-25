@@ -16,12 +16,13 @@ PDF, DOCX ve TXT formatındaki sistem, ağ ve altyapı dokümanlarını indeksle
 ```text
 Frontend (React :5173) -> HTTP / SSE Akışı -> Backend (.NET 9 :5080)
 
-DocumentService: Doküman yükleme, parçalama (chunking) ve SQLite kaydı
+DocumentService: Doküman yükleme (Yalnızca .pdf, .docx, .txt formatları), parçalama (chunking) ve SQLite kaydı
 RetrievalService: Soru embedding'i, kosinüs benzerliği ve filtreleme
 RagChatService: Prompt derleme, Ollama streaming yanıt ve kaynak iletimi
 OllamaService: Yerel modellerin yönetimi
 ```
 ### RAG Akışı
+```text
 Doküman Yükleme -> Metin Çıkarma -> Chunking (550) -> Embedding -> SQLite İndeksleme
 Kullanıcı Sorgusu -> Vektör Arama -> Kosinüs Benzerliği -> Top-4 Bağlam -> Ollama Stream Yanıt
 
@@ -41,6 +42,7 @@ Max Output Tokens: 350
 Min Similarity: 0.65
 
 Confident Similarity: 0.70
+
 ```
 ## Kurulum ve Çalıştırma
 **1.Ollama Modellerini İndirin:**
@@ -67,11 +69,4 @@ npm run dev
    Tarayıcınızdan http://localhost:5173 adresine gidin.
 ```
 
-
-
-Model Warm-Up: Uygulama açılışında model RAM'de tutularak ilk yanıt gecikmesi önlenir.
-
-Akış Desteği: Token bazlı SSE akışı ile anlık çıktı üretilir.
-
-Güvenlik: Yalnızca izinli dosya formatları (.pdf, .docx, .txt) kabul edilir, SHA-256 ile mükerrer kontrolü yapılır.
 
